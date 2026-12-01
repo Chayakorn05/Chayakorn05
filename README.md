@@ -1,16 +1,26 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Chayakorn Techaphatthanawong
-=====================================================================================================================================================
+# Hi, I'm Chayakorn Techaphatthanawong 👋
 
-Web Developer
--------------
+Computer Science student at **University of Phayao** (School of ICT, class of 2028), based in Thailand.
+I build mobile and web apps that solve problems I actually have, then test them on real devices with real data.
 
-* 🌍  I'm based in Thailand
-* ✉️  You can contact me at [chayakorn.techa@gmail.com](mailto:chayakorn.techa@gmail.com)
+- 🎯 Looking for an internship (Web / Mobile / AI Developer), **May – September 2027**
+- 🤖 I build with AI coding assistants (Claude Code, Codex): I write the requirements, review every change, and test the result myself
+- ✉️ [chayakorn.techa@gmail.com](mailto:chayakorn.techa@gmail.com)
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
-</p>
+## Featured projects
 
-### Socials
+| Project | What it does | Stack |
+|---|---|---|
+| [**Slip Tracker**](https://github.com/Chayakorn05/slip-tracker) | Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending. Fully on-device OCR (QR + ML Kit + Tesseract Thai), no internet permission. Tested on a real phone with real KTB and K PLUS slips; 132 unit tests + 41 instrumented tests in CI. | Kotlin, Jetpack Compose, Room, Hilt, ML Kit, Tesseract |
+| [**Workout Log**](https://github.com/Chayakorn05/workout-log) | Offline Android strength-training tracker: logs weight × reps × RIR per set, suggests weight increases (double progression), charts e1RM and weekly sets, JSON backup/restore. v1.3.0. | Kotlin, Jetpack Compose, Room, MVVM |
+| [**JodCal**](https://github.com/Chayakorn05/JodCal) | Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning. Session auth with CSRF protection, shared Zod validation, Docker + Caddy deploy setup. | React, TypeScript, Hono, SQLite, Drizzle, Docker |
+| [**Codex Taskbar Monitor**](https://github.com/Chayakorn05/CodexTaskbarMonitor) | Windows taskbar widget showing the remaining 5-hour / 7-day quota of Codex, Claude and Antigravity, with tray menu, details window, low-quota alerts and settings. v1.1.1. | C#, WPF, .NET 10 |
+| [**Green Area Analysis Thailand**](https://github.com/Felsau/Green-Area-Analysis-Thailand) | Team bachelor's thesis: dashboard analysing Thailand's green areas (NDVI, land surface temperature, land use) from Google Earth Engine, with tree-planting recommendations. My part: GIS dataset upload module. | Python, FastAPI, React, Supabase, Docker |
 
-<p align="left"> <a href="https://www.github.com/Chayakorn05" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.facebook.com/chayakorn.techaphatthanawong.9" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
+## Tools I use
+
+**Mobile:** Kotlin · Jetpack Compose · Room · Flutter (coursework)
+**Web:** TypeScript · React · Vite · Node.js (Hono) · Next.js · HTML/CSS
+**Backend & data:** Python · FastAPI · SQL (PostgreSQL, SQLite)
+**Desktop:** C# · WPF / .NET
+**Workflow:** Git & GitHub (pull requests, GitHub Actions CI) · Docker · Android Studio · VS Code
