@@ -15,7 +15,7 @@ I build mobile and web apps that solve problems I actually have, then test them 
 | [**Workout Log**](https://github.com/Chayakorn05/workout-log) | Offline Android strength-training tracker: logs weight × reps × RIR per set, suggests weight increases (double progression), charts e1RM and weekly sets, JSON backup/restore. v1.3.0. | Kotlin, Jetpack Compose, Room, MVVM |
 | [**JodCal**](https://github.com/Chayakorn05/JodCal) | Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning. Session auth with CSRF protection, shared Zod validation, Docker + Caddy deploy setup. | React, TypeScript, Hono, SQLite, Drizzle, Docker |
 | [**Codex Taskbar Monitor**](https://github.com/Chayakorn05/CodexTaskbarMonitor) | Windows taskbar widget showing the remaining 5-hour / 7-day quota of Codex, Claude and Antigravity, with tray menu, details window, low-quota alerts and settings. v1.1.1. | C#, WPF, .NET 10 |
-| [**Green Area Analysis Thailand**](https://github.com/Felsau/Green-Area-Analysis-Thailand) | Team bachelor's thesis: dashboard analysing Thailand's green areas (NDVI, land surface temperature, land use) from Google Earth Engine, with tree-planting recommendations. My part: GIS dataset upload module. | Python, FastAPI, React, Supabase, Docker |
+| [**Green Area Analysis Thailand**](https://github.com/Felsau/Green-Area-Analysis-Thailand) | Team bachelor's thesis: dashboard analysing Thailand's green areas (NDVI, land surface temperature, land use) from Google Earth Engine, with tree-planting recommendations. My part: GIS dataset upload module (in progress on a feature branch). | Python, FastAPI, React, Supabase, Docker |
 
 ## Tools I use
 
