@@ -1,26 +1,49 @@
-# Hi, I'm Chayakorn Techaphatthanawong 👋
+<div align="center">
 
-Computer Science student at **University of Phayao** (School of ICT, class of 2028), based in Thailand.
-I build mobile and web apps that solve problems I actually have, then test them on real devices with real data.
+# Hi, I'm Chayakorn 👋
 
-- 🎯 Looking for an internship (Web / Mobile / AI Developer), **May – September 2027**
-- 🤖 I build with AI coding assistants (Claude Code, Codex, Google Antigravity): I write the requirements, review every change, and test the result myself
-- ✉️ [chayakorn.techa@gmail.com](mailto:chayakorn.techa@gmail.com)
+**Computer Science student · Mobile & Web Developer**<br>
+University of Phayao, Thailand
+
+[![Open to internship](https://img.shields.io/badge/Open%20to%20internship-May%E2%80%93Sep%202027-2ea44f?style=for-the-badge)](mailto:chayakorn.techa@gmail.com)
+[![Email](https://img.shields.io/badge/Email-chayakorn.techa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chayakorn.techa@gmail.com)
+
+</div>
+
+## About me
+
+- 🎓 BSc Computer Science, School of ICT, University of Phayao (class of 2028)
+- 📱 I build Android and web apps for problems I actually have, then test them on real devices with real data
+- 🤖 I work with AI coding assistants (Claude Code, Codex, Google Antigravity): I write the requirements, review every change, and test the result myself
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Slip Tracker**](https://github.com/Chayakorn05/slip-tracker) | Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending. Fully on-device OCR (QR + ML Kit + Tesseract Thai), no internet permission. Tested on a real phone with real KTB and K PLUS slips; 132 unit tests + 41 instrumented tests in CI. | Kotlin, Jetpack Compose, Room, Hilt, ML Kit, Tesseract |
-| [**Workout Log**](https://github.com/Chayakorn05/workout-log) | Offline Android strength-training tracker: logs weight × reps × RIR per set, suggests weight increases (double progression), charts e1RM and weekly sets, JSON backup/restore. v1.3.0. | Kotlin, Jetpack Compose, Room, MVVM |
-| [**JodCal**](https://github.com/Chayakorn05/JodCal) | Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning. Session auth with CSRF protection, shared Zod validation, Docker + Caddy deploy setup. | React, TypeScript, Hono, SQLite, Drizzle, Docker |
-| [**Codex Taskbar Monitor**](https://github.com/Chayakorn05/CodexTaskbarMonitor) | Windows taskbar widget showing the remaining 5-hour / 7-day quota of Codex, Claude and Antigravity, with tray menu, details window, low-quota alerts and settings. v1.1.1. | C#, WPF, .NET 10 |
-| [**Green Area Analysis Thailand**](https://github.com/Felsau/Green-Area-Analysis-Thailand) | Team bachelor's thesis: dashboard analysing Thailand's green areas (NDVI, land surface temperature, land use) from Google Earth Engine, with tree-planting recommendations. My part: GIS dataset upload module (in progress on a feature branch). | Python, FastAPI, React, Supabase, Docker |
+**🧾 [Slip Tracker](https://github.com/Chayakorn05/slip-tracker)** — Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending, fully on-device with no internet permission. Tested with real Krungthai and K PLUS slips; 132 unit + 41 instrumented tests.<br>
+<sub>Kotlin · Jetpack Compose · Room · ML Kit · Tesseract OCR</sub>
 
-## Tools I use
+**🏋️ [Workout Log](https://github.com/Chayakorn05/workout-log)** — Offline strength-training tracker that logs weight × reps × RIR per set and suggests when to add weight, with e1RM and weekly-sets charts.<br>
+<sub>Kotlin · Jetpack Compose · Room</sub>
 
-**Mobile:** Kotlin · Jetpack Compose · Room · Flutter (coursework)
-**Web:** TypeScript · React · Vite · Node.js (Hono) · Next.js · HTML/CSS
-**Backend & data:** Python · FastAPI · SQL (PostgreSQL, SQLite)
-**Desktop:** C# · WPF / .NET
-**Workflow:** Git & GitHub (pull requests, GitHub Actions CI) · Docker · Android Studio · VS Code
+**🍱 [JodCal](https://github.com/Chayakorn05/JodCal)** — Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning, CSRF-protected sessions and a Docker deploy setup.<br>
+<sub>TypeScript · React · Hono · SQLite · Docker</sub>
+
+**📊 [Codex Taskbar Monitor](https://github.com/Chayakorn05/CodexTaskbarMonitor)** — Windows taskbar widget showing the remaining 5-hour and 7-day quota of Codex, Claude and Antigravity.<br>
+<sub>C# · WPF · .NET 10</sub>
+
+**🌳 [Green Area Analysis Thailand](https://github.com/Felsau/Green-Area-Analysis-Thailand)** (team project) — Thesis dashboard analysing Thailand's green areas from Google Earth Engine. My part: GIS dataset upload module (in progress).<br>
+<sub>Python · FastAPI · React · Supabase</sub>
+
+## Tech stack
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Compose-4285F4?logo=jetpackcompose&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
