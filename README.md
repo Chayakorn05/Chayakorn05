@@ -2,7 +2,7 @@
 
 # Hi, I'm Chayakorn 👋
 
-**Computer Science student · Mobile & Web Developer**
+**Computer Science student · Mobile & Web Developer**<br>
 University of Phayao, Thailand
 
 [![Open to internship](https://img.shields.io/badge/Open%20to%20internship-May%E2%80%93Sep%202027-2ea44f?style=for-the-badge)](mailto:chayakorn.techa@gmail.com)
