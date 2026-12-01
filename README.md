@@ -4,7 +4,7 @@ Computer Science student at **University of Phayao** (School of ICT, class of 20
 I build mobile and web apps that solve problems I actually have, then test them on real devices with real data.
 
 - 🎯 Looking for an internship (Web / Mobile / AI Developer), **May – September 2027**
-- 🤖 I build with AI coding assistants (Claude Code, Codex): I write the requirements, review every change, and test the result myself
+- 🤖 I build with AI coding assistants (Claude Code, Codex, Google Antigravity): I write the requirements, review every change, and test the result myself
 - ✉️ [chayakorn.techa@gmail.com](mailto:chayakorn.techa@gmail.com)
 
 ## Featured projects
