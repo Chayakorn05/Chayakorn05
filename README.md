@@ -18,19 +18,19 @@ University of Phayao, Thailand
 
 ## Featured projects
 
-**🧾 [Slip Tracker](https://github.com/Chayakorn05/slip-tracker)** — Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending, fully on-device with no internet permission. Tested with real Krungthai and K PLUS slips; 132 unit + 41 instrumented tests.<br>
+**🧾 [Slip Tracker](https://github.com/Chayakorn05/slip-tracker)** — Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending, fully on-device with no internet permission. OCR tuned on 142 real slips from 5 Thai banking and wallet apps; 300+ unit tests.<br>
 <sub>Kotlin · Jetpack Compose · Room · ML Kit · Tesseract OCR</sub>
 
-**🏋️ [Workout Log](https://github.com/Chayakorn05/workout-log)** — Offline strength-training tracker that logs weight × reps × RIR per set and suggests when to add weight, with e1RM and weekly-sets charts.<br>
+**🏋️ [Workout Log](https://github.com/Chayakorn05/workout-log)** — Offline strength-training tracker that logs weight × reps × RIR per set and suggests when to add weight. Strength charts, cardio logs and automatic backups; 300+ unit tests.<br>
 <sub>Kotlin · Jetpack Compose · Room</sub>
 
-**🍱 [JodCal](https://github.com/Chayakorn05/JodCal)** — Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning, CSRF-protected sessions and a Docker deploy setup.<br>
-<sub>TypeScript · React · Hono · SQLite · Docker</sub>
+**🍱 [JodCal](https://github.com/Chayakorn05/JodCal)** — Full-stack meal, exercise and weight tracker (PWA) with a Thai food database, AI food-photo analysis, barcode scanning and offline meal logging. [Live app](https://jodcal-theta.vercel.app)<br>
+<sub>TypeScript · React · Hono · PostgreSQL · Playwright · Vercel</sub>
 
 **📊 [Codex Taskbar Monitor](https://github.com/Chayakorn05/CodexTaskbarMonitor)** — Windows taskbar widget showing the remaining 5-hour and 7-day quota of Codex, Claude and Antigravity.<br>
 <sub>C# · WPF · .NET 10</sub>
 
-**🌳 [Green Area Analysis Thailand](https://github.com/Felsau/Green-Area-Analysis-Thailand)** (team project) — Thesis dashboard analysing Thailand's green areas from Google Earth Engine. My part: GIS dataset upload module (in progress).<br>
+**🌳 [Green Area Analysis Thailand](https://github.com/Felsau/Green-Area-Analysis-Thailand)** (team project) — Thesis dashboard analysing Thailand's green areas from Google Earth Engine. [Live site](https://green-area-frontend-liart.vercel.app). My part: GIS dataset upload module ([draft pull request](https://github.com/Felsau/Green-Area-Analysis-Thailand/pull/30), not on the live site yet).<br>
 <sub>Python · FastAPI · React · Supabase</sub>
 
 ## Tech stack
