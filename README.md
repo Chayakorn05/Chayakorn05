@@ -2,10 +2,10 @@
 
 # Hi, I'm Chayakorn 👋
 
-**Computer Science student · Mobile & Web Developer**<br>
+**Computer Science student · Web & Mobile Developer**<br>
 University of Phayao, Thailand
 
-[![Open to internship](https://img.shields.io/badge/Open%20to%20internship-May%E2%80%93Sep%202027-2ea44f?style=for-the-badge)](mailto:chayakorn.techa@gmail.com)
+[![Open to internship](https://img.shields.io/badge/Open%20to%20internship-May%202027%20%E2%80%93%20Mar%202028-2ea44f?style=for-the-badge)](mailto:chayakorn.techa@gmail.com)
 [![Email](https://img.shields.io/badge/Email-chayakorn.techa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chayakorn.techa@gmail.com)
 
 </div>
@@ -18,20 +18,20 @@ University of Phayao, Thailand
 
 ## Featured projects
 
-**🧾 [Slip Tracker](https://github.com/Chayakorn05/slip-tracker)** — Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending, fully on-device with no internet permission. Tested with real Krungthai and K PLUS slips; 132 unit + 41 instrumented tests.<br>
-<sub>Kotlin · Jetpack Compose · Room · ML Kit · Tesseract OCR</sub>
+**🍱 [JodCal](https://github.com/Chayakorn05/JodCal)** — Full-stack meal, exercise and weight tracker (PWA) with 287 foods, AI food-photo analysis, barcode scanning and offline meal logging. 113 unit and API tests + 54 browser tests. [Live app](https://jodcal-theta.vercel.app) (sign-up needs an invite code).<br>
+<sub>TypeScript · React · Hono · PostgreSQL (Supabase) · Playwright · Vercel</sub>
 
-**🏋️ [Workout Log](https://github.com/Chayakorn05/workout-log)** — Offline strength-training tracker that logs weight × reps × RIR per set and suggests when to add weight, with e1RM and weekly-sets charts.<br>
-<sub>Kotlin · Jetpack Compose · Room</sub>
+**🌳 [Green Area Analysis Thailand](https://github.com/Felsau/Green-Area-Analysis-Thailand)** (team project) — Dashboard analysing Thailand's green areas from Google Earth Engine. [Live site](https://green-area-frontend-liart.vercel.app). My part: GIS dataset upload module ([draft pull request](https://github.com/Felsau/Green-Area-Analysis-Thailand/pull/30), not on the live site yet).<br>
+<sub>Python · FastAPI · React · Supabase</sub>
 
-**🍱 [JodCal](https://github.com/Chayakorn05/JodCal)** — Full-stack meal, exercise and weight tracker (PWA) with AI food-photo scanning, CSRF-protected sessions and a Docker deploy setup.<br>
-<sub>TypeScript · React · Hono · SQLite · Docker</sub>
-
-**📊 [Codex Taskbar Monitor](https://github.com/Chayakorn05/CodexTaskbarMonitor)** — Windows taskbar widget showing the remaining 5-hour and 7-day quota of Codex, Claude and Antigravity.<br>
+**📊 [Codex Taskbar Monitor](https://github.com/Chayakorn05/CodexTaskbarMonitor)** — Windows taskbar widget showing the remaining 5-hour and 7-day quota of Codex, Claude and Antigravity, with reset countdowns and low-quota alerts.<br>
 <sub>C# · WPF · .NET 10</sub>
 
-**🌳 [Green Area Analysis Thailand](https://github.com/Felsau/Green-Area-Analysis-Thailand)** (team project) — Thesis dashboard analysing Thailand's green areas from Google Earth Engine. My part: GIS dataset upload module (in progress).<br>
-<sub>Python · FastAPI · React · Supabase</sub>
+**🧾 [Slip Tracker](https://github.com/Chayakorn05/slip-tracker)** — Android app that reads Thai bank-transfer slips from the photo gallery and logs daily spending, fully on-device with no internet permission. OCR tuned on 142 real slips from 5 Thai banking and wallet apps; 329 unit + 94 instrumented tests.<br>
+<sub>Kotlin · Jetpack Compose · Room · ML Kit · Tesseract OCR</sub>
+
+**🏋️ [Workout Log](https://github.com/Chayakorn05/workout-log)** — Offline strength-training tracker that logs weight × reps × RIR per set and suggests when to add weight, with strength charts, cardio logs and automatic backups. 303 unit + 40 instrumented tests.<br>
+<sub>Kotlin · Jetpack Compose · Room</sub>
 
 ## Tech stack
 
